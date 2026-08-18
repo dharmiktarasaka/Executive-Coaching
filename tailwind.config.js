@@ -1,0 +1,85 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  darkMode: "class",
+  theme: {
+    extend: {
+      colors: {
+        background: "#081425",
+        "on-background": "#d8e3fb",
+        surface: "#081425",
+        "surface-dim": "#081425",
+        "surface-bright": "#2f3a4c",
+        "surface-container-lowest": "#040e1f",
+        "surface-container-low": "#111c2d",
+        "surface-container": "#152031",
+        "surface-container-high": "#1f2a3c",
+        "surface-container-highest": "#2a3548",
+        "on-surface": "#d8e3fb",
+        "on-surface-variant": "#c6c6cd",
+        primary: "#bec6e0",
+        "on-primary": "#283044",
+        "primary-container": "#0f172a",
+        "on-primary-container": "#798098",
+        secondary: "#e9c176",
+        "secondary-dark": "#c5a059",
+        "on-secondary": "#412d00",
+        "secondary-container": "#604403",
+        "on-secondary-container": "#dab36a",
+        tertiary: "#7bd0ff",
+        "on-tertiary": "#00354a",
+        "tertiary-container": "#001a27",
+        "on-tertiary-container": "#008abb",
+        outline: "#909097",
+        "outline-variant": "#45464d",
+      },
+      fontFamily: {
+        serif: ["'Playfair Display'", "serif"],
+        display: ["'Playfair Display'", "serif"],
+        sans: ["'Inter'", "sans-serif"],
+        body: ["'Inter'", "sans-serif"],
+        label: ["'Geist'", "'Inter'", "sans-serif"],
+      },
+      maxWidth: {
+        "container-max": "1440px",
+      },
+      spacing: {
+        "section-padding-sm": "64px",
+        "section-padding-lg": "120px",
+        gutter: "32px",
+      },
+      borderRadius: {
+        DEFAULT: "0.25rem",
+        lg: "0.5rem",
+        xl: "0.75rem",
+        "2xl": "1rem",
+        "3xl": "1.5rem",
+      },
+      boxShadow: {
+        "glass": "0 8px 32px 0 rgba(0, 0, 0, 0.37)",
+        "diffuse": "0 20px 60px -10px rgba(0, 0, 0, 0.5), 0 10px 40px -20px rgba(15, 23, 42, 0.8)",
+        "gold-glow": "0 0 25px rgba(233, 193, 118, 0.25)",
+        "blue-glow": "0 0 25px rgba(123, 208, 255, 0.25)",
+      },
+      animation: {
+        "shimmer": "shimmer 2.5s infinite",
+        "pulse-slow": "pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite",
+        "float": "float 6s ease-in-out infinite",
+      },
+      keyframes: {
+        shimmer: {
+          "0%": { transform: "translateX(-100%)" },
+          "100%": { transform: "translateX(200%)" },
+        },
+        float: {
+          "0%, 100%": { transform: "translateY(0)" },
+          "50%": { transform: "translateY(-10px)" },
+        },
+      },
+    },
+  },
+  plugins: [],
+};
